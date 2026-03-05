@@ -752,6 +752,53 @@
  .ldv-camp-ico.is-master{border-color:#5545a060;color:#aa8800}
  #camp-toast{position:fixed;bottom:22px;right:22px;z-index:9999;padding:10px 16px;border-radius:5px;font-weight:bold;font-size:.78rem;max-width:310px;pointer-events:none;opacity:0;transition:opacity .3s}
  #camp-sh-ov{z-index:8500}
+
+ /* ===== FULL SHEET VIEWER (tela cheia, estilo Ordem Paranormal) ===== */
+ #fsv-ov{display:none;position:fixed;inset:0;z-index:9100;background:#06080a;flex-direction:column;overflow:hidden}
+ #fsv-ov.show{display:flex}
+ .fsv-topbar{width:100%;display:flex;align-items:center;gap:12px;padding:12px 20px;border-bottom:1px solid #14142a;background:#060610;box-sizing:border-box;flex-shrink:0}
+ .fsv-back{background:none;border:1px solid #1a1a40;color:#5050a0;padding:6px 14px;border-radius:4px;cursor:pointer;font-size:.65rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;transition:all .18s;display:flex;align-items:center;gap:6px}
+ .fsv-back:hover{border-color:#5050c0;color:white}
+ .fsv-title{flex:1;font-size:.85rem;font-weight:800;color:#d0d0ff;letter-spacing:2px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ .fsv-badge{font-size:.55rem;font-weight:800;padding:3px 10px;border-radius:10px;text-transform:uppercase;letter-spacing:1px;white-space:nowrap}
+ .fsv-badge-ro{background:#0a0a20;border:1px solid #1a1a40;color:#404060}
+ .fsv-badge-edit{background:#0a1a0a;border:1px solid #1a4a1a;color:#50a060}
+ .fsv-badge-master{background:#1a0a30;border:1px solid #3a1060;color:#9060d0}
+ .fsv-body{flex:1;overflow-y:auto;padding:20px 16px;max-width:900px;margin:0 auto;width:100%;box-sizing:border-box}
+ .fsv-hero{display:flex;align-items:flex-start;gap:18px;background:#08081a;border:1px solid #1a1a3a;border-radius:10px;padding:18px;margin-bottom:16px}
+ .fsv-photo{width:80px;height:80px;border-radius:8px;border:2px solid #2a2a60;flex-shrink:0;background:#0a0a20;display:flex;align-items:center;justify-content:center;font-size:2rem;overflow:hidden}
+ .fsv-photo img{width:100%;height:100%;object-fit:cover}
+ .fsv-hero-info{flex:1;min-width:0}
+ .fsv-charname{font-size:1.5rem;font-weight:900;color:white;letter-spacing:2px;margin:0 0 3px;line-height:1.1}
+ .fsv-player{font-size:.63rem;color:#30306070;letter-spacing:1px;margin-bottom:10px}
+ .fsv-tags{display:flex;gap:5px;flex-wrap:wrap}
+ .fsv-tag{font-size:.58rem;font-weight:700;padding:2px 8px;border-radius:8px;text-transform:uppercase;letter-spacing:1px}
+ .fsv-tag-class{background:#180a2a;border:1px solid #381560;color:#8050c0}
+ .fsv-tag-raca{background:#0a180a;border:1px solid #183a18;color:#509050}
+ .fsv-tag-lv{background:#181208;border:1px solid #3a2808;color:#a08030}
+ .fsv-tag-misc{background:#080e18;border:1px solid #14243a;color:#406080}
+ .fsv-stats-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:16px}
+ @media(min-width:540px){.fsv-stats-grid{grid-template-columns:repeat(6,1fr)}}
+ .fsv-stat{background:#06061a;border:1px solid #12123a;border-radius:6px;padding:9px 5px;text-align:center}
+ .fsv-stat-lbl{font-size:.48rem;color:#28286060;text-transform:uppercase;letter-spacing:1px;margin-bottom:2px}
+ .fsv-stat-val{font-size:1.1rem;font-weight:900;color:#c0c0f0}
+ .fsv-section{margin-bottom:16px}
+ .fsv-sec-title{font-size:.56rem;font-weight:800;color:#28285a;text-transform:uppercase;letter-spacing:2px;margin-bottom:8px;padding-bottom:4px;border-bottom:1px solid #12123a}
+ .fsv-attrs-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}
+ @media(min-width:560px){.fsv-attrs-grid{grid-template-columns:repeat(3,1fr)}}
+ .fsv-attr-card{background:#08081a;border:1px solid #16163a;border-radius:6px;overflow:hidden}
+ .fsv-attr-head{display:flex;align-items:center;justify-content:space-between;padding:8px 12px;background:#0c0c22}
+ .fsv-attr-sigla{font-size:.78rem;font-weight:900;color:white;letter-spacing:2px}
+ .fsv-attr-val{font-size:1.2rem;font-weight:900;color:#7a9a7a}
+ .fsv-attr-subs{padding:4px 10px 8px}
+ .fsv-sub{display:flex;justify-content:space-between;font-size:.6rem;padding:2px 0;border-bottom:1px solid rgba(255,255,255,.03);color:#40406060}
+ .fsv-sub b{color:#5858a0}
+ .fsv-text-box{background:#04040e;border:1px solid #14143a;border-radius:5px;padding:10px 12px;font-size:.75rem;color:#6060a0;white-space:pre-wrap;line-height:1.7;max-height:140px;overflow-y:auto}
+ .fsv-updated{text-align:right;font-size:.52rem;color:#14143a;margin-top:14px}
+ .fsv-action-btn{display:flex;align-items:center;justify-content:center;gap:8px;padding:12px;border-radius:6px;font-size:.72rem;font-weight:700;text-transform:uppercase;letter-spacing:1px;cursor:pointer;width:100%;margin-top:16px;border:none;transition:all .2s}
+ .fsv-btn-edit{background:#0a1f0a;border:1px solid #1d4a1d;color:#55c070}
+ .fsv-btn-edit:hover{background:#0d2a0d;border-color:#2a6a2a}
+ .fsv-ritual-tag{display:inline-block;background:#16082a;border:1px solid #341460;color:#9060d0;font-size:.55rem;padding:1px 7px;border-radius:6px;margin-left:6px;font-weight:700;vertical-align:middle}
  /* ========== LANDING ========== */
  #ldv-landing{display:none;position:fixed;inset:0;z-index:8000;background:#080a08;flex-direction:column;align-items:center;justify-content:center;gap:0}
  #ldv-landing.show{display:flex}
@@ -1496,7 +1543,8 @@ circulos: '2' },
    // Se chamar de outro lugar (landing, slots, logout), o DOM tem valores vazios/padrão
    // e sobrescreveria os dados reais do personagem que estão em memória.
    const mc = document.getElementById('main-container');
-   const sheetVisible = mc && mc.style.display !== 'none' && mc.style.display !== '';
+   // display='' = visível (showSheet define assim). Apenas display='none' = oculto.
+   const sheetVisible = mc && mc.style.display !== 'none';
 
    if (sheetVisible) {
      state.name    = document.getElementById('char-name').value.trim() || state.name || 'Sem Nome';
@@ -2442,9 +2490,8 @@ circulos: '2' },
 
  // --- Telas ---
  function showLanding(){
-   // Salva ANTES de esconder a ficha, enquanto o DOM ainda tem os valores corretos
    const mc = document.getElementById('main-container');
-   if(mc && mc.style.display !== 'none' && mc.style.display !== '') saveCurrentCharacter();
+   if(mc && mc.style.display !== 'none') saveCurrentCharacter();
    document.getElementById('ldv-landing').classList.add('show');
    document.getElementById('ldv-slots').classList.remove('show');
    document.getElementById('ldv-camps').classList.remove('show');
@@ -2452,9 +2499,8 @@ circulos: '2' },
    document.getElementById('feral-banner').style.display='none';
  }
  async function showSlots(){
-   // Salva ANTES de esconder a ficha, enquanto o DOM ainda tem os valores corretos
    const mc = document.getElementById('main-container');
-   if(mc && mc.style.display !== 'none' && mc.style.display !== '') await saveCurrentCharacter();
+   if(mc && mc.style.display !== 'none') await saveCurrentCharacter();
    document.getElementById('ldv-landing').classList.remove('show');
    document.getElementById('ldv-slots').classList.add('show');
    document.getElementById('ldv-camps').classList.remove('show');
@@ -2463,9 +2509,8 @@ circulos: '2' },
    renderSlots();
  }
  function showCamps(){
-   // Salva ANTES de esconder a ficha, enquanto o DOM ainda tem os valores corretos
    const mc = document.getElementById('main-container');
-   if(mc && mc.style.display !== 'none' && mc.style.display !== '') saveCurrentCharacter();
+   if(mc && mc.style.display !== 'none') saveCurrentCharacter();
    document.getElementById('ldv-landing').classList.remove('show');
    document.getElementById('ldv-slots').classList.remove('show');
    document.getElementById('ldv-camps').classList.add('show');
@@ -2551,7 +2596,7 @@ circulos: '2' },
 
  // Auto-save a cada 30 segundos quando na tela da ficha
  setInterval(()=>{
-   if(document.getElementById('main-container').style.display!=='none'&&document.getElementById('main-container').style.display!==''){
+   if(document.getElementById('main-container').style.display !== 'none'){
      saveCurrentCharacter();
    }
  },30000);
@@ -2731,12 +2776,12 @@ circulos: '2' },
 // FIREBASE CONFIG — PREENCHA COM SEU PROJETO
 // =============================================================
 const firebaseConfig = {
-  apiKey: "AIzaSyAE7U19Ae5rjY5ikHJKPSJNYUZWOh7RAQ0",
-  authDomain: "escarniorpg-fb4bf.firebaseapp.com",
-  projectId: "escarniorpg-fb4bf",
-  storageBucket: "escarniorpg-fb4bf.firebasestorage.app",
-  messagingSenderId: "179115287935",
-  appId: "1:179115287935:web:8321b14eab1efd3145e64a"
+  apiKey: "AIzaSyCh9ktIBThcZ7ZPFar1cVhU4VMSV5OQiz4",
+  authDomain: "verific-do-site.firebaseapp.com",
+  projectId: "verific-do-site",
+  storageBucket: "verific-do-site.firebasestorage.app",
+  messagingSenderId: "921605354008",
+  appId: "1:921605354008:web:22f0ae0098fe86f0dac96d"
 };
 // =============================================================
 
@@ -3186,58 +3231,138 @@ async function cvSendMySheet(){
 }
 async function cvLeaveCamp(){if(!confirm('Sair desta campanha?'))return;await fbLeaveCamp(_cvCode);campToast('Você saiu da campanha.','ok');closeCampView();}
 
+// ===== VIEWER DE FICHA COMPLETO (tela cheia) =====
 async function cvViewSheet(uid){
   let s=_cvSheets[uid];
   if(!s){s=await fbGetSheet(_cvCode,uid);if(s)_cvSheets[uid]=s;}
-  const member=(_cvCamp.members||[]).find(m=>m.uid===uid);
-  const memberName=member?member.name:uid;const isMRow=uid===_cvCamp.masterUid;
-  const ov=document.getElementById('camp-sh-ov');const box=document.getElementById('camp-sh-box');
-  if(!ov||!box)return;
-  ov.style.display='flex';ov.onclick=e=>{if(e.target===ov)ov.style.display='none';};
-  const closeBtn=`<button onclick="document.getElementById('camp-sh-ov').style.display='none'" style="background:none;border:none;color:#6666bb;font-size:1.3rem;cursor:pointer;flex-shrink:0;"><i class="fas fa-times"></i></button>`;
-  if(!s){box.innerHTML=`<div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;gap:10px;"><h3 style="margin:0;color:#8888dd;font-size:.95rem;">Ficha de ${memberName}</h3>${closeBtn}</div><div class="cv-alert cv-alert-warn">Jogador ainda não enviou a ficha.</div>`;return;}
+  const member=(_cvCamp.members||[]).find(m=>m.uid===uid)||{};
+  const memberName=member.name||uid;
+  const isOwner=uid===(_currentUser&&_currentUser.uid);
+  const canEdit=isOwner||_cvIsMaster;
+
+  // Topbar
+  const ov=document.getElementById('fsv-ov');
+  document.getElementById('fsv-title').textContent=s?(s.charName||'Sem Nome'):('Ficha de '+memberName);
+  const badge=document.getElementById('fsv-badge');
+  if(isOwner){badge.className='fsv-badge fsv-badge-edit';badge.innerHTML='<i class="fas fa-user"></i> Sua Ficha';}
+  else if(_cvIsMaster){badge.className='fsv-badge fsv-badge-master';badge.innerHTML='<i class="fas fa-crown"></i> Mestre';}
+  else{badge.className='fsv-badge fsv-badge-ro';badge.innerHTML='<i class="fas fa-eye"></i> Visualizando';}
+
+  const body=document.getElementById('fsv-body');
+  if(!s){
+    body.innerHTML=`<div style="text-align:center;padding:70px 20px;">
+      <i class="fas fa-scroll" style="font-size:3rem;color:#1a1a4060;display:block;margin-bottom:18px;"></i>
+      <div style="color:#2a2a6080;font-size:.83rem;">${memberName} ainda não enviou a ficha para esta campanha.</div>
+    </div>`;
+    ov.classList.add('show');return;
+  }
+
   const t=s.totals||{};
-  const attrHtml=['con','for','des','int','ins','car'].map(k=>`<div class="cv-attr-box"><div class="cv-attr-lbl">${k.toUpperCase()}</div><div class="cv-attr-val">${t[k]??0}</div></div>`).join('');
-  const photoHtml=s.fotoPerfil?`<img src="${s.fotoPerfil}" style="width:50px;height:50px;border-radius:50%;object-fit:cover;border:2px solid #28286a;margin-right:12px;flex-shrink:0;" alt="">`:
-  `<div style="width:50px;height:50px;border-radius:50%;background:#101028;border:2px solid #28286a;display:flex;align-items:center;justify-content:center;font-size:1.2rem;margin-right:12px;flex-shrink:0;">⚔️</div>`;
-  box.innerHTML=`
-  <div style="display:flex;justify-content:space-between;align-items:flex-start;margin-bottom:16px;gap:10px;">
-    <div style="display:flex;align-items:center;">${photoHtml}<div><h3 style="margin:0;color:#8888dd;font-size:.95rem;">${s.charName||'Sem Nome'}</h3><div style="font-size:.65rem;color:#404068;">${memberName}${isMRow?' · 👑 Mestre':''}</div></div></div>
-    ${closeBtn}
-  </div>
-  <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-bottom:14px;">
-    <div class="cv-info-cell"><span class="cv-info-lbl">RAÇA</span><span class="cv-info-val">${s.raca||'—'}</span></div>
-    <div class="cv-info-cell"><span class="cv-info-lbl">CLASSE</span><span class="cv-info-val" style="font-size:.78rem;">${s.charClass||'—'}</span></div>
-    <div class="cv-info-cell"><span class="cv-info-lbl">NÍVEL</span><span class="cv-info-val">${s.level||1}</span></div>
-    <div class="cv-info-cell"><span class="cv-info-lbl">IDADE</span><span class="cv-info-val">${s.age||'—'}</span></div>
-    <div class="cv-info-cell"><span class="cv-info-lbl">ALTURA</span><span class="cv-info-val">${s.altura||'—'}</span></div>
-    <div class="cv-info-cell"><span class="cv-info-lbl">ANIMALIA</span><span class="cv-info-val" style="color:#e08080;">${s.animalia||0}</span></div>
-  </div>
-  <div class="cv-stats-grid">
-    <div class="cv-stat-box"><div class="cv-stat-lbl">HP MÁX</div><div class="cv-stat-val" style="color:#e08080;">${s.hp||0}</div></div>
-    <div class="cv-stat-box"><div class="cv-stat-lbl">DEFESA</div><div class="cv-stat-val" style="color:#8080e0;">${s.ca||0}</div></div>
-    <div class="cv-stat-box"><div class="cv-stat-lbl">ARMADURA</div><div class="cv-stat-val" style="color:#80e0e0;">${s.ar||0}</div></div>
-    <div class="cv-stat-box"><div class="cv-stat-lbl">CÍRCULOS</div><div class="cv-stat-val">${s.circulos||0}</div></div>
-    <div class="cv-stat-box"><div class="cv-stat-lbl">ANIMALIA</div><div class="cv-stat-val" style="color:#e08080;">${s.animalia||0}</div></div>
-    <div class="cv-stat-box"><div class="cv-stat-lbl">RITUAL</div><div class="cv-stat-val" style="color:#b090ff;">${s.ritualStage||0}</div></div>
-  </div>
-  <div class="cv-section-title">Atributos</div>
-  <div class="cv-attrs-grid">${attrHtml}</div>
-  ${s.itens?`<div class="cv-section-title">Itens</div><div class="cv-sheet-content">${s.itens}</div>`:''}
-  ${s.rituais?`<div class="cv-section-title">Rituais</div><div class="cv-sheet-content">${s.rituais}</div>`:''}
-  <div style="text-align:right;margin-top:10px;font-size:.58rem;color:#18184060;">Atualizado: ${s.updatedAt?new Date(s.updatedAt).toLocaleString('pt-BR'):'—'}</div>`;
+
+  // Sub-perícias por atributo
+  function subs(k){
+    const v=t[k]||0;const f=n=>Math.floor(v/n);
+    const m={
+      con:[['Resist. Venenos',f(5)*10+'%'],['HP por Força',5]],
+      for:[['Dano Físico',v],['Intimidação',f(5)],['Carga (kg)',f(3)]],
+      des:[['Precisão',v],['Atletismo',f(5)*2],['Furtividade',f(5)*2]],
+      int:[['Natureza',v],['Investigação',f(5)*2],['Arcano',f(5)]],
+      ins:[['Autopres.',v+f(5)],['Intuição',f(5)*2],['Sobrevivência',f(5)]],
+      car:[['Performance',f(5)*2],['Liderança',f(5)],['Manipulação',f(5)]]
+    };
+    return(m[k]||[]).map(([n,vv])=>`<div class="fsv-sub"><span>${n}</span><b>+${vv}</b></div>`).join('');
+  }
+
+  const ATTRS=['con','for','des','int','ins','car'];
+  const ALBL={con:'CON',for:'FOR',des:'DES',int:'INT',ins:'INS',car:'CAR'};
+
+  const attrsHtml=ATTRS.map(k=>`
+    <div class="fsv-attr-card">
+      <div class="fsv-attr-head"><span class="fsv-attr-sigla">${ALBL[k]}</span><span class="fsv-attr-val">${t[k]??0}</span></div>
+      <div class="fsv-attr-subs">${subs(k)}</div>
+    </div>`).join('');
+
+  const photo=s.fotoPerfil
+    ?`<div class="fsv-photo"><img src="${s.fotoPerfil}" alt=""></div>`
+    :`<div class="fsv-photo"><i class="fas fa-user" style="color:#28285060;font-size:1.8rem;"></i></div>`;
+
+  const ritualTag=s.ritualStage>0?`<span class="fsv-ritual-tag">⬡ Ritual ${s.ritualStage}</span>`:'';
+
+  const editBtn=canEdit?`<button class="fsv-action-btn fsv-btn-edit" onclick="fsvOpenEdit('${uid}')">
+    <i class="fas fa-${isOwner?'edit':'shield-alt'}"></i>
+    ${isOwner?'Abrir Minha Ficha para Edição':'Ver Ficha Completa (Modo Mestre)'}
+  </button>`:'';
+
+  body.innerHTML=`
+    <div class="fsv-hero">
+      ${photo}
+      <div class="fsv-hero-info">
+        <div class="fsv-charname">${s.charName||'Sem Nome'}${ritualTag}</div>
+        <div class="fsv-player"><i class="fas fa-user" style="margin-right:5px;opacity:.35;"></i>${memberName}</div>
+        <div class="fsv-tags">
+          <span class="fsv-tag fsv-tag-class">${s.charClass||'—'}</span>
+          <span class="fsv-tag fsv-tag-raca"><i class="fas fa-dna" style="margin-right:3px;opacity:.6;"></i>${s.raca||'—'}</span>
+          <span class="fsv-tag fsv-tag-lv">Nv ${s.level||1}</span>
+          ${s.age?`<span class="fsv-tag fsv-tag-misc">${s.age} anos</span>`:''}
+          ${s.altura?`<span class="fsv-tag fsv-tag-misc">${s.altura}</span>`:''}
+        </div>
+      </div>
+    </div>
+
+    <div class="fsv-section">
+      <div class="fsv-sec-title"><i class="fas fa-heart" style="margin-right:5px;color:#802020;"></i>Status</div>
+      <div class="fsv-stats-grid">
+        <div class="fsv-stat"><div class="fsv-stat-lbl">HP MÁX</div><div class="fsv-stat-val" style="color:#d07070;">${s.hp||0}</div></div>
+        <div class="fsv-stat"><div class="fsv-stat-lbl">DEFESA</div><div class="fsv-stat-val" style="color:#7070d0;">${s.ca||0}</div></div>
+        <div class="fsv-stat"><div class="fsv-stat-lbl">ARMADURA</div><div class="fsv-stat-val" style="color:#70c0d0;">${s.ar||0}</div></div>
+        <div class="fsv-stat"><div class="fsv-stat-lbl">CÍRCULOS</div><div class="fsv-stat-val" style="color:#b0b0f0;">${s.circulos||0}</div></div>
+        <div class="fsv-stat"><div class="fsv-stat-lbl">ANIMALIA</div><div class="fsv-stat-val" style="color:#d07070;">${s.animalia||0}</div></div>
+        <div class="fsv-stat"><div class="fsv-stat-lbl">RITUAL</div><div class="fsv-stat-val" style="color:#a080e0;">${s.ritualStage||0}</div></div>
+      </div>
+    </div>
+
+    <div class="fsv-section">
+      <div class="fsv-sec-title"><i class="fas fa-fist-raised" style="margin-right:5px;"></i>Atributos & Perícias</div>
+      <div class="fsv-attrs-grid">${attrsHtml}</div>
+    </div>
+
+    ${s.itens?`<div class="fsv-section">
+      <div class="fsv-sec-title"><i class="fas fa-backpack" style="margin-right:5px;"></i>Itens & Equipamentos</div>
+      <div class="fsv-text-box">${s.itens}</div>
+    </div>`:''}
+
+    ${s.rituais?`<div class="fsv-section">
+      <div class="fsv-sec-title"><i class="fas fa-moon" style="margin-right:5px;"></i>Rituais & Notas</div>
+      <div class="fsv-text-box">${s.rituais}</div>
+    </div>`:''}
+
+    ${editBtn}
+    <div class="fsv-updated">Ficha enviada em: ${s.updatedAt?new Date(s.updatedAt).toLocaleString('pt-BR'):'—'}</div>
+  `;
+  ov.classList.add('show');
+}
+
+function fsvClose(){
+  document.getElementById('fsv-ov').classList.remove('show');
+}
+
+function fsvOpenEdit(uid){
+  fsvClose();
+  if(uid===(_currentUser&&_currentUser.uid)){
+    // Dono: abre a ficha local para edição
+    document.getElementById('ldv-camp-view').classList.remove('show');
+    showSlots();
+  }
+  // Mestre: apenas fecha o viewer e volta para a campanha
 }
 
 // ===== NAVEGAÇÃO COM AUTH =====
-// Override showLanding para mostrar email do usuário
 const _origShowLanding = showLanding;
 showLanding = function(){
   _origShowLanding();
-  if(_currentUser){
-    const emailEl=document.getElementById('ldv-user-email');
-    if(emailEl)emailEl.textContent=_currentUser.email;
-  }
+  if(_currentUser){const e=document.getElementById('ldv-user-email');if(e)e.textContent=_currentUser.email;}
   document.getElementById('ldv-camp-view').classList.remove('show');
+  const fsv=document.getElementById('fsv-ov');if(fsv)fsv.classList.remove('show');
 };
 
 // Override showCamps para suportar camp-view
@@ -3567,5 +3692,15 @@ if(_fbConfigured && _auth){
   </div>
  </div>
  <div id="camp-sh-ov"><div id="camp-sh-box"></div></div>
+
+ <!-- VIEWER DE FICHA COMPLETO -->
+ <div id="fsv-ov">
+   <div class="fsv-topbar">
+     <button class="fsv-back" onclick="fsvClose()"><i class="fas fa-arrow-left"></i> Voltar</button>
+     <span class="fsv-title" id="fsv-title">Ficha</span>
+     <span class="fsv-badge" id="fsv-badge"></span>
+   </div>
+   <div class="fsv-body" id="fsv-body"></div>
+ </div>
 </body>
 </html>
